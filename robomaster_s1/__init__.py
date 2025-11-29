@@ -18,6 +18,7 @@ from robomaster_s1.exceptions import (
     SDKModeNotEnabled,
     Timeout,
 )
+from robomaster_s1.mode_detection import detect_connection_mode, probe_tcp
 
 __all__ = [
     # Configuration
@@ -38,4 +39,7 @@ __all__ = [
     "FirmwareTooNew",
     "MultipleClientsDetected",
     "DiscoveryFailed",
+    # Mode Detection
+    "detect_connection_mode",
+    "probe_tcp",
 ]
