@@ -18,6 +18,7 @@ from robomaster_s1.exceptions import (
     SDKModeNotEnabled,
     Timeout,
 )
+from robomaster_s1.reconnection import ReconnectionManager
 
 __all__ = [
     # Configuration
@@ -38,4 +39,6 @@ __all__ = [
     "FirmwareTooNew",
     "MultipleClientsDetected",
     "DiscoveryFailed",
+    # Reconnection
+    "ReconnectionManager",
 ]
