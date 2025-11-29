@@ -1,5 +1,6 @@
 """Robomaster S1 SDK for Python 3.10+."""
 
+from robomaster_s1.command_executor import CommandExecutor, CommandType
 from robomaster_s1.config import (
     BackoffPolicy,
     ConnectionConfig,
@@ -29,6 +30,9 @@ __all__ = [
     # Enums
     "ConnectionMode",
     "ConnectionState",
+    "CommandType",
+    # Command Execution
+    "CommandExecutor",
     # Exceptions
     "S1ConnectionError",
     "ConnectionRefused",
