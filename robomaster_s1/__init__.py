@@ -18,6 +18,11 @@ from robomaster_s1.exceptions import (
     SDKModeNotEnabled,
     Timeout,
 )
+from robomaster_s1.sdk_verification import (
+    health_check,
+    query_firmware_version,
+    verify_sdk_mode,
+)
 
 __all__ = [
     # Configuration
@@ -38,4 +43,8 @@ __all__ = [
     "FirmwareTooNew",
     "MultipleClientsDetected",
     "DiscoveryFailed",
+    # SDK Verification
+    "verify_sdk_mode",
+    "query_firmware_version",
+    "health_check",
 ]
