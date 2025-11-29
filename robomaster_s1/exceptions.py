@@ -62,10 +62,8 @@ class SDKModeNotEnabled(S1ConnectionError):
     requires a firmware hack or special configuration.
     """
 
-    def __init__(self) -> None:
-        super().__init__(
-            "SDK mode not enabled. Check if hack is active and persists after reboot."
-        )
+    def __init__(self, message: str = "SDK mode not enabled. Check if hack is active and persists after reboot.") -> None:
+        super().__init__(message)
 
 
 class FirmwareTooNew(S1ConnectionError):
