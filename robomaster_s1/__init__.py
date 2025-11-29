@@ -7,6 +7,7 @@ from robomaster_s1.config import (
     TimeoutProfile,
     UDP_DISCOVERY_PORT,
 )
+from robomaster_s1.connection import S1Connection
 from robomaster_s1.enums import ConnectionMode, ConnectionState
 from robomaster_s1.exceptions import (
     ConnectionRefused,
@@ -20,6 +21,8 @@ from robomaster_s1.exceptions import (
 )
 
 __all__ = [
+    # Main API
+    "S1Connection",
     # Configuration
     "ConnectionConfig",
     "BackoffPolicy",
